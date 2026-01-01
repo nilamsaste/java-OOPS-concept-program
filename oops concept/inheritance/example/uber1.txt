@@ -1,0 +1,42 @@
+# import requests
+# import mysql.connector
+# import pandas as pd
+
+# Given a path to a file or a directory. Assuming files are all txt format. Implement an Iterator which traverses over all words in those files.
+
+path.hasNext() == 
+
+parent_dic
+   a.txt
+   b.txt
+   child_dict1
+        c.txt
+        child_dict1_1
+            D.TXT
+        
+    
+dest=parent_dic
+
+
+result=[]
+
+def read_dir(path)
+    filenames=getAlltheFileNames(path)
+    for file in filenames:
+        if os.path.isfile(file):
+            result.append(read_file(file))
+        elif os.path.isdir(file):
+            read_dir(file)
+            
+def read_file(filename):
+    //read file and return content
+    
+    
+    
+read_file_itertor(filename,offset):
+    
+    
+class ReadIterator:
+    long offset
+    def next(filepath,offset):
+        

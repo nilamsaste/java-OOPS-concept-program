@@ -1,0 +1,7 @@
+public class B extends A
+{
+	public void m3()
+	{
+		System.out.println("m3 of class b");
+	}
+}
